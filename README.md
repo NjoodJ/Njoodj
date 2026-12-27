@@ -35,6 +35,7 @@ I design and deploy AI systems that run in production, and I measure each part o
 | [dataset-doctor](https://github.com/NjoodJ/dataset-doctor) | Multi-agent dataset audit before training: leaks, train/test overlap, label typos, mislabels; benchmarked on injected errors |
 | [agent-trace-lens](https://github.com/NjoodJ/agent-trace-lens) | Root-cause analysis for multi-agent runs: the step and the agent behind loops, hallucinated tool arguments and unsupported answers |
 | [Contract Review Agents](https://github.com/NjoodJ/contract-review-agents) | LangGraph multi-agent contract review on CUAD, agents split by failure mode, per-stage evaluation, human-in-the-loop |
+| [RAG Evaluation Harness](https://github.com/NjoodJ/rag-eval-harness) | Retrieval and generation scored separately: chunking × BM25 / TF-IDF / dense / hybrid, groundedness, abstention |
 | [RAG with LangChain](https://github.com/NjoodJ/RAG_With_Langchain) | Arabic & English news Q&A: multilingual embeddings, Pinecone, Cohere reranking, cited answers |
 | [Arabic OCR](https://github.com/NjoodJ/Arabic-OCR) | PDF text layer + Tesseract OCR fallback, Arabic normalization, broken-ligature detection |
 | [Headline Generation](https://github.com/NjoodJ/T5_summarization) | T5-small fine-tuning with ROUGE vs a from-scratch Seq2Seq LSTM with attention |
