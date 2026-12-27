@@ -32,12 +32,14 @@ I design and deploy AI systems that run in production, and I measure each part o
 
 | Project | What it shows |
 |---|---|
+| [dataset-doctor](https://github.com/NjoodJ/dataset-doctor) | Multi-agent dataset audit before training: leaks, train/test overlap, label typos, mislabels; benchmarked on injected errors |
+| [agent-trace-lens](https://github.com/NjoodJ/agent-trace-lens) | Root-cause analysis for multi-agent runs: the step and the agent behind loops, hallucinated tool arguments and unsupported answers |
 | [Contract Review Agents](https://github.com/NjoodJ/contract-review-agents) | LangGraph multi-agent contract review on CUAD, agents split by failure mode, per-stage evaluation, human-in-the-loop |
 | [RAG with LangChain](https://github.com/NjoodJ/RAG_With_Langchain) | Arabic & English news Q&A: multilingual embeddings, Pinecone, Cohere reranking, cited answers |
 | [Arabic OCR](https://github.com/NjoodJ/Arabic-OCR) | PDF text layer + Tesseract OCR fallback, Arabic normalization, broken-ligature detection |
 | [Headline Generation](https://github.com/NjoodJ/T5_summarization) | T5-small fine-tuning with ROUGE vs a from-scratch Seq2Seq LSTM with attention |
 | [Arabic Machine Translation](https://github.com/NjoodJ/Arabic-Machine-Translation) | TURJUMAN (AraT5) translation from 20 languages, BLEU / chrF scoring |
-| [Nationality from Name](https://github.com/NjoodJ/Predict-nationality-Based-on-name) | Character n-grams lift macro-F1 from 0.16 to 0.68 over word counts |
+| [Nationality from Name](https://github.com/NjoodJ/Predict-nationality-Based-on-name) | Character n-grams: macro-F1 0.16 → 0.68, top-3 accuracy 91.6% |
 
 <details>
 <summary>More projects</summary>
